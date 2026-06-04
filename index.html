@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edukasi Seru: Fungsi Invers</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="progress-container">
+        <div class="progress-bar" id="myBar"></div>
+    </div>
+
+    <div class="custom-cursor" id="cursor"></div>
+
+    <div class="bg-particles" id="particles"></div>
+
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <i class="fa-solid fa-calculator"></i> SmartMath
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#hero" class="nav-link active">Home</a></li>
+                <li><a href="#pengertian" class="nav-link">Pengertian</a></li>
+                <li><a href="#syarat" class="nav-link">Syarat</a></li>
+                <li><a href="#cara" class="nav-link">Cara Mencari</a></li>
+                <li><a href="#rumus-cepat" class="nav-link">Rumus Cepat</a></li>
+                <li><a href="#contoh" class="nav-link">Contoh Soal</a></li>
+                <li><a href="#kuis" class="nav-link">Latihan Kuis</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <div class="hero-content reveal">
+                <h1>Taklukkan <span style="color: var(--primary-blue);">Fungsi Invers</span> dengan Mudah!</h1>
+                <p>Belajar matematika tidak lagi membosankan. Pahami konsep fungsi kebalikan (invers) secara visual,
+                    interaktif, dan menyenangkan bareng SmartMath!</p>
+                <a href="#pengertian" class="btn">Mulai Belajar <i class="fa-solid fa-arrow-right"></i></a>
+
+                <div class="stats-container">
+                    <div class="stat-box">
+                        <div class="stat-number" data-target="3">0</div>
+                        <p style="font-size:0.9rem; margin:0;">Langkah Mudah</p>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number" data-target="100">0</div>
+                        <p style="font-size:0.9rem; margin:0;">% Paham</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pengertian">
+        <div class="container">
+            <div class="glass-card reveal">
+                <h2>Apa itu Fungsi Invers?</h2>
+                <div class="grid-2">
+                    <div>
+                        <p>Bayangkan kamu punya sebuah mesin pembuat jus. Kamu memasukkan buah apel, lalu mesin
+                            mengeluarkan jus apel. Nah, <strong>Fungsi Invers</strong> adalah proses kebalikannya:
+                            sebuah mesin ajaib yang bisa mengubah kembali jus apel tersebut menjadi buah apel utuh!</p>
+                        <p>Secara matematis, jika fungsi awal dinamakan <strong>f(x)</strong>, maka fungsi kebalikannya
+                            atau inversnya ditulis dengan simbol <strong>f⁻¹(x)</strong>.</p>
+                    </div>
+                    <div>
+                        <div class="math-box"
+                            style="text-align: center; border-left: none; border-top: 5px solid var(--primary-blue);">
+                            <p style="font-weight: bold; margin-bottom: 5px;">Notasi Fungsi Invers</p>
+                            <span style="font-size: 2rem; color: #6c5ce7;">f(x) → f⁻¹(x)</span>
+                            <p style="font-size: 0.9rem; font-weight: normal; margin: 10px 0 0 0;">Jika f(a) = b, maka
+                                f⁻¹(b) = a</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="syarat">
+        <div class="container">
+            <div class="glass-card reveal">
+                <h2>Syarat Suatu Fungsi Memiliki Invers</h2>
+                <p>Tidak semua fungsi bisa diinverskan lho! Agar sebuah fungsi memiliki fungsi invers, fungsi tersebut
+                    harus termasuk ke dalam jenis <strong>Fungsi Bijektif</strong> atau sering disebut fungsi
+                    <strong>Korespondensi Satu-Satu</strong>.</p>
+
+                <div class="grid-2" style="margin-top: 20px;">
+                    <div class="summary-item" style="border-top-color: var(--primary-blue);">
+                        <h4><i class="fa-solid fa-circle-check" style="color: green;"></i> Apa itu Bijektif?</h4>
+                        <p style="font-size: 0.95rem; margin-top:10px;">Artinya setiap anggota di daerah asal (domain)
+                            dipasangkan tepat dengan satu anggota di daerah kawan (kodomain), dan tidak ada anggota
+                            kodomain yang jomblo atau berpasangan lebih dari sekali.</p>
+                    </div>
+                    <div class="summary-item" style="border-top-color: red;">
+                        <h4><i class="fa-solid fa-triangle-exclamation" style="color: orange;"></i> Kenapa harus
+                            Satu-Satu?</h4>
+                        <p style="font-size: 0.95rem; margin-top:10px;">Jika ada dua anggota asal menunjuk ke hasil yang
+                            sama, saat prosesnya dibalik (invers), hasil tersebut akan bingung harus kembali ke anggota
+                            asal yang mana. Hal itu melanggar aturan definisi fungsi dasar!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cara">
+        <div class="container">
+            <div class="glass-card reveal">
+                <h2>Tiga Langkah Mudah Mencari Invers</h2>
+                <p>Kamu bisa menaklukkan soal fungsi invers hanya dengan mengikuti 3 langkah sistematis berikut ini:</p>
+                <ul class="steps">
+                    <li><strong>Langkah 1:</strong> Ubah bentuk f(x) menjadi variabel y. (Contoh: y = 2x + 3)</li>
+                    <li><strong>Langkah 2:</strong> Lakukan operasi aljabar sampai variabel x berdiri sendiri di satu
+                        ruas (x = ... )</li>
+                    <li><strong>Langkah 3:</strong> Ganti variabel x menjadi f⁻¹(x) dan ganti variabel y kembali menjadi
+                        x. Selesai!</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="rumus-cepat">
+        <div class="container">
+            <div class="glass-card reveal">
+                <h2>⚡ Rumus Cepat (Trik Praktis)</h2>
+                <p>Selain menggunakan 3 langkah aljabar di atas, kamu juga bisa menggunakan **rumus praktis** ini untuk
+                    langsung menemukan jawaban pada bentuk soal yang sering keluar di ujian:</p>
+
+                <div class="grid-2" style="margin-top: 20px;">
+                    <div class="summary-item" style="border-top-color: #6c5ce7;">
+                        <h4>1. Bentuk Linear</h4>
+                        <p style="font-size: 0.9rem; margin: 5px 0;">Sangat cocok untuk fungsi berderajat satu.</p>
+                        <div class="math-box" style="font-size: 1rem; padding: 12px;">
+                            Jika: <strong>f(x) = ax + b</strong><br>
+                            Maka: <strong>f⁻¹(x) = (x - b) / a</strong>
+                        </div>
+                    </div>
+                    <div class="summary-item" style="border-top-color: #e84393;">
+                        <h4>2. Bentuk Pecahan Linear</h4>
+                        <p style="font-size: 0.9rem; margin: 5px 0;">Triknya: Tukar posisi <em>a</em> dan <em>d</em>,
+                            lalu ubah tandanya.</p>
+                        <div class="math-box" style="font-size: 1rem; padding: 12px;">
+                            Jika: <strong>f(x) = (ax + b) / (cx + d)</strong><br>
+                            Maka: <strong>f⁻¹(x) = (-dx + b) / (cx - a)</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contoh">
+        <div class="container">
+            <div class="glass-card reveal">
+                <h2>Contoh Soal & Pembahasan</h2>
+                <p>Mari kita uji rumus cepat dan 3 langkah aljabar ke dalam contoh soal nyata.</p>
+
+                <div class="math-box">
+                    <strong>Soal:</strong> Tentukan fungsi invers dari f(x) = 2x + 3!
+                </div>
+
+                <h4 style="margin-top: 20px;"><i class="fa-solid fa-lightbulb" style="color: var(--accent-yellow)"></i>
+                    Pembahasan Langkah Aljabar:</h4>
+                <div class="math-box" style="background: rgba(255,255,255,0.5); font-weight: normal;">
+                    <p><strong>Langkah 1:</strong> Ubah f(x) menjadi y<br>
+                        <span style="color: blue; font-weight:600;">y = 2x + 3</span>
+                    </p>
+
+                    <p><strong>Langkah 2:</strong> Pindahkan ruas agar x sendirian<br>
+                        y - 3 = 2x<br>
+                        <span style="color: blue; font-weight:600;">x = (y - 3) / 2</span>
+                    </p>
+
+                    <p><strong>Langkah 3:</strong> Ubah x menjadi f⁻¹(x) dan y menjadi x<br>
+                        <span style="color: green; font-size: 1.3rem; font-weight:700;">f⁻¹(x) = (x - 3) / 2</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kuis">
+        <div class="container">
+            <div class="glass-card reveal">
+                <h2><i class="fa-solid fa-brain" style="color: #6c5ce7;"></i> Uji Kemampuanmu (Kuis Interaktif)</h2>
+                <p>Yuk, ukur sejauh mana pemahamanmu tentang materi Fungsi Invers lewat 3 tantangan soal berikut!</p>
+
+                <form id="quizForm" class="quiz-wrapper">
+                    <div class="question-card">
+                        <div class="question-text">Soal 1: Jika f(x) = 3x - 5, tentukan invers dari fungsi tersebut!
+                        </div>
+                        <div class="options-list">
+                            <label class="option-label">
+                                <input type="radio" name="q1" value="A"> A. (x + 5) / 3
+                            </label>
+                            <label class="option-label">
+                                <input type="radio" name="q1" value="B"> B. (x - 5) / 3
+                            </label>
+                            <label class="option-label">
+                                <input type="radio" name="q1" value="C"> C. 3x + 5
+                            </label>
+                            <label class="option-label">
+                                <input type="radio" name="q1" value="D"> D. x/3 - 5
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="question-card">
+                        <div class="question-text">Soal 2: Jika f(x) = 2x + 1, maka f⁻¹(x) adalah...</div>
+                        <div class="options-list">
+                            <label class="option-label">
+                                <input type="radio" name="q2" value="A"> A. (x - 1) / 2
+                            </label>
+                            <label class="option-label">
+                                <input type="radio" name="q2" value="B"> B. x + 1/2
+                            </label>
+                            <label class="option-label">
+                                <input type="radio" name="q2" value="C"> C. 2x - 1
+                            </label>
+                            <label class="option-label">
+                                <input type="radio" name="q2" value="D"> D. (x + 1) / 2
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="question-card">
+                        <div class="question-text">Soal 3: Syarat utama agar suatu fungsi dapat memiliki fungsi invers
+                            adalah...</div>
+                        <div class="options-list">
+                            <label class="option-label">
+                                <input type="radio" name="q3" value="A"> A. Merupakan fungsi genap
+                            </label>
+                            <label class="option-label">
+                                <input type="radio" name="q3" value="B"> B. Merupakan fungsi ganjil
+                            </label>
+                            <label class="option-label">
+                                <input type="radio" name="q3" value="C"> C. Merupakan fungsi satu-satu (bijektif)
+                            </label>
+                            <label class="option-label">
+                                <input type="radio" name="q3" value="D"> D. Merupakan fungsi konstan
+                            </label>
+                        </div>
+                    </div>
+
+                    <div style="display:flex; gap:15px;">
+                        <button type="button" class="btn" onclick="checkAnswers()">Cek Jawaban <i
+                                class="fa-solid fa-paper-plane"></i></button>
+                        <button type="button" class="btn" style="background: #95a5a6; box-shadow:none;"
+                            onclick="resetQuiz()">Ulang Kuis</button>
+                    </div>
+                </form>
+
+                <div class="result-box" id="resultBox">
+                    <h3>Hasil Analisis Kuis Kamu</h3>
+                    <div class="result-score" id="scoreText">0 / 3</div>
+                    <div class="motivation-text" id="motivationText">Tetap semangat belajar ya!</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="back-to-top" id="backToTop" onclick="scrollToTop()">
+        <i class="fa-solid fa-chevron-up"></i>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p style="font-size:1.1rem; font-weight:700; color: var(--primary-blue); margin-bottom: 5px;">
+                By Haidar Rafi Jaelani, XI SIJA 2
+            </p>
+            <p style="font-size:0.9rem; margin:0; opacity: 0.8;">
+                &copy; 2026 SmartMath Edukasi Interaktif. Dibuat dengan <i class="fa-solid fa-heart"
+                    style="color:red;"></i> untuk Siswa SMA/SMK Indonesia.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
